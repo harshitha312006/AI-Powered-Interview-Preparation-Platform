@@ -1,17 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PrepAI Interview</title>
-
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
@@ -21,31 +16,26 @@
         <h1>PrepAI Interview 🤖</h1>
 
         <p id="role"></p>
-
         <p id="difficulty"></p>
 
-        <h2>Question 1</h2>
+        <h2 id="questionNumber">Question 1</h2>
 
-        <h3>
-            What is Object Oriented Programming?
-        </h3>
+        <h3 id="questionText"></h3>
 
-        <textarea
-            id="answer"
-            rows="7"
-            placeholder="Type your answer here...">
-        </textarea>
+        <textarea id="answer" rows="7"
+            placeholder="Type your answer here..."></textarea>
 
-        <button onclick="submitAnswer()">
+        <button id="submitBtn" onclick="submitAnswer()">
             Submit Answer
         </button>
 
         <div id="feedback"></div>
+
+        <div id="finalResult"></div>
 
     </div>
 
     <script src="interview.js"></script>
 
 </body>
-
 </html>
